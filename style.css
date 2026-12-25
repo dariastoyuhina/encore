@@ -67,7 +67,7 @@ h1{font-size:clamp(42px,4.9vw,70px);line-height:.98;letter-spacing:-.012em}
 .tel .n{display:flex;align-items:center;justify-content:space-between;gap:6px 14px;flex-wrap:wrap}
 .tel .n a{font-size:clamp(30px,2.6vw,40px);line-height:1.1;font-weight:700;text-decoration:none;color:var(--navy);white-space:nowrap}
 .copy{min-height:44px;padding:0 14px;border:0;background:var(--mist);font:500 16px RC,Arial,sans-serif;color:var(--navy);cursor:pointer;transition:.2s}.copy:hover{background:var(--navy);color:#fff}
-.tel p{margin-top:8px;color:var(--text)}
+.tel p{margin-top:10px;color:var(--text)}
 
 /* running line */
 .run{background:var(--navy);color:#fff;overflow:hidden;padding:20px 0;white-space:nowrap;font-size:22px;font-weight:500}
