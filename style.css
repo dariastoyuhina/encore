@@ -295,6 +295,7 @@ footer a{color:#fff}
  footer img,footer p:nth-of-type(1),footer p:nth-of-type(2){grid-column:auto}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.slides img:first-child{opacity:1}.js [data-r],.js .wd>span{opacity:1;translate:0}.js [data-c]{clip-path:none}}
-@media(min-width:1201px){h1{font-size:clamp(48px,4.1vw,62px)}nav>ul{justify-content:center}}
+.pc{display:none}
+@media(min-width:1201px){h1{font-size:clamp(48px,4.1vw,62px)}nav>ul{justify-content:center}.pc{display:inline}.red .lead{max-width:none}}
 .ic{display:block}
 @media(max-width:600px){.hero .slides{bottom:auto;height:275px}.hero .slides img{object-position:35% 44%}.hero .slides img:nth-child(2){object-position:42% 26%}.hero .slides img:nth-child(3){object-position:50% 58%}.logo img{transform:translateY(-5px)}}
