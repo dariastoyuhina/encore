@@ -1,0 +1,10 @@
+_preview/
+_hero*.html
+_header-buttons-1440.png
+*.png.bak
+.DS_Store
+Thumbs.db
+.env
+.env.*
+.vercel
+node_modules/
